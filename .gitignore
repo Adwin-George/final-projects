@@ -1,0 +1,18 @@
+# Java
+*.class
+*.log
+
+# Eclipse
+bin/
+.settings/
+
+# IntelliJ
+.idea/
+out/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
